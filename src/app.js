@@ -12,7 +12,13 @@ const { swaggerUi, swaggerSpec } = require("./config/swagger");
 const app = express();
 
 app.use(helmet());
-app.use(cors());
+app.use(cors({
+  origin: [
+    'http://localhost:5173',
+    'https://smartdesk-fkakwx40n-divya-raj-singhs-projects.vercel.app'
+  ],
+  credentials: true
+}));
 app.use(morgan("combined"));
 app.use(express.json({ limit: "1mb" }));
 app.use(rateLimiter);
