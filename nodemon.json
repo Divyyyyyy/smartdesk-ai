@@ -1,0 +1,11 @@
+{
+    "ignore": [
+      "node_modules",
+      "tests",
+      "*.test.js",
+      "src/docs/swagger.json",
+      "logs/*"
+    ],
+    "watch": ["src"],
+    "ext": "js,json"
+  }
