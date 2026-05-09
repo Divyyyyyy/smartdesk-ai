@@ -15,6 +15,7 @@ app.use(helmet());
 app.use(cors({
   origin: [
     'http://localhost:5173',
+    'https://smartdesk-ai-ten.vercel.app',
     'https://smartdesk-fkakwx40n-divya-raj-singhs-projects.vercel.app'
   ],
   credentials: true
